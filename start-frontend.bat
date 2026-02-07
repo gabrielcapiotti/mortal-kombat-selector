@@ -1,0 +1,3 @@
+@echo off
+echo Iniciando Mortal Kombat Frontend...
+start "" "frontend\index.html"

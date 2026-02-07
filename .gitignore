@@ -1,0 +1,26 @@
+# Maven
+target/
+*.class
+.mvn/wrapper/maven-wrapper.properties
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Frontend (caso adicione node no futuro)
+node_modules/
+npm-debug.log
+
+# Build artifacts
+backend/target/
+backend/help.md
